@@ -1,0 +1,25 @@
+{
+  "name": "mindmetrics",
+  "displayName": "Mindmetrics",
+  "version": "1.0.0",
+  "description": "Query and act on your marketing and advertising data from more than 30 connected platforms: spend, performance, reports, alerts and guarded campaign changes.",
+  "author": {
+    "name": "Mindmetrics",
+    "email": "contact@mindmetrics.ai"
+  },
+  "homepage": "https://mindmetrics.ai",
+  "repository": "https://github.com/MindmetricsHQ/cursor-plugin",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "mindmetrics",
+    "marketing",
+    "advertising",
+    "analytics",
+    "reporting",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": ["marketing", "advertising", "analytics", "mcp"],
+  "mcpServers": "./mcp.json"
+}
