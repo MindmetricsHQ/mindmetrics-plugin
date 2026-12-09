@@ -49,6 +49,17 @@ analytics source.
 
 The hosted server is the source of truth for tool names and schemas.
 
+## Skills and commands
+
+The plugin ships four skills and two commands. None of them changes an ad account.
+
+| Name | What it does |
+| --- | --- |
+| `mindmetrics-getting-started` | Checks which projects and sources the connection reaches, and what to do when nothing is connected yet. |
+| `mindmetrics-why-it-moved` (command `/mindmetrics-why-it-moved`) | Finds the biggest movement in spend, CPA or conversions over the last 7 days and lists the account changes that coincide with it, with before and after values. Says so when nothing coincides. |
+| `mindmetrics-wasted-search-terms` (command `/mindmetrics-wasted-search-terms`) | Sorts a Google Ads account's search terms into exclude, add, review or keep with the Search Term Optimizer, after checking credits and asking for your yes. Nothing is written to Google Ads. Starting an analysis spends credits, so it needs a connection authorised with "allow writes" ticked. |
+| `mindmetrics-goals-pacing` | Shows where a project stands against the goals defined in Mindmetrics. |
+
 ## Permissions and safety
 
 - Access follows the workspace's existing permissions: tools are filtered by the user's role, the plan's

@@ -1,8 +1,8 @@
 {
   "name": "mindmetrics",
   "displayName": "Mindmetrics",
-  "version": "1.0.0",
-  "description": "Query and act on your marketing and advertising data from more than 30 connected platforms: spend, performance, reports, alerts and guarded campaign changes.",
+  "version": "1.1.0",
+  "description": "Query your marketing and advertising data from more than 30 connected platforms, see why spend or CPA moved, and review search terms. Read-only by default; nothing changes in an ad account without your yes.",
   "author": {
     "name": "Mindmetrics",
     "email": "contact@mindmetrics.ai"
@@ -17,9 +17,28 @@
     "advertising",
     "analytics",
     "reporting",
+    "mcp",
+    "why it moved",
+    "change history",
+    "search terms",
+    "negative keywords",
+    "wasted ad spend",
+    "Google Ads",
+    "Meta Ads",
+    "GA4",
+    "CPA",
+    "ROAS"
+  ],
+  "category": "data_and_analytics",
+  "tags": [
+    "marketing",
+    "advertising",
+    "analytics",
+    "read-only",
     "mcp"
   ],
-  "category": "integrations",
-  "tags": ["marketing", "advertising", "analytics", "mcp"],
+  "skills": "./skills/",
+  "commands": "./commands/",
+  "rules": "./rules/",
   "mcpServers": "./mcp.json"
 }

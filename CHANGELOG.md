@@ -2,6 +2,11 @@
 
 All notable changes to this plugin are documented here.
 
+## 1.1.0
+
+- Added four read-only skills (`mindmetrics-getting-started`, `mindmetrics-why-it-moved`, `mindmetrics-wasted-search-terms`, `mindmetrics-goals-pacing`), two commands and one rule.
+- Category is now `data_and_analytics`.
+
 ## 1.0.0 — initial release
 
 - Added the `mindmetrics` remote MCP server, `https://app.mindmetrics.ai/api/mcp` (Streamable HTTP).
