@@ -1,0 +1,8 @@
+{
+  "name": "mindmetrics-test",
+  "owner": { "name": "Mindmetrics", "url": "https://mindmetrics.ai" },
+  "description": "Test marketplace for the Mindmetrics plugin.",
+  "plugins": [
+    { "name": "mindmetrics", "source": "./plugins/mindmetrics", "description": "Mindmetrics marketing data, read-only skills.", "category": "data_and_analytics" }
+  ]
+}

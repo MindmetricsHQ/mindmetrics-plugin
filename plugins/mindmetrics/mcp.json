@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mindmetrics": {
+      "type": "http",
+      "url": "https://app.mindmetrics.ai/api/mcp"
+    }
+  }
+}
