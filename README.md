@@ -39,7 +39,7 @@ Then run `/mcp`, select `mindmetrics` and sign in.
 ```bash
 codex plugin marketplace add MindmetricsHQ/mindmetrics-plugin
 codex plugin add mindmetrics@mindmetrics
-codex mcp login mindmetrics
+codex mcp login mindmetrics --scopes query
 ```
 
 ### Gemini CLI
@@ -85,8 +85,8 @@ The hosted server is the source of truth for tool names and schemas.
 
 ## Skills and commands
 
-The plugin ships four skills and two commands. None of them changes an ad account. Codex loads the
-skills only; the rule in `rules/` is read by Cursor only.
+The plugin ships four skills and two commands. None of them changes an ad account. Claude Code and
+Codex load the skills and the commands; the rule in `rules/` is read by Cursor only.
 
 | Name | What it does |
 | --- | --- |

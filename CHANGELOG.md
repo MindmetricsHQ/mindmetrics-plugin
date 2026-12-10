@@ -2,6 +2,10 @@
 
 All notable changes to this plugin are documented here.
 
+## Packaging, 2026-12-10
+
+- The same plugin now installs in Claude Code (`.claude-plugin/`) and Codex (`.codex-plugin/`, `.agents/plugins/marketplace.json`). Nothing changes for Cursor.
+
 ## 1.1.0
 
 - Added four read-only skills (`mindmetrics-getting-started`, `mindmetrics-why-it-moved`, `mindmetrics-wasted-search-terms`, `mindmetrics-goals-pacing`), two commands and one rule.
