@@ -1,20 +1,54 @@
-# Mindmetrics for Cursor
+# Mindmetrics plugin
 
-Cursor plugin that connects your agent to [Mindmetrics](https://mindmetrics.ai) through Mindmetrics's
-official remote [Model Context Protocol](https://modelcontextprotocol.io/) server.
+Plugin for Cursor, Claude Code and Codex that connects your agent to [Mindmetrics](https://mindmetrics.ai)
+through Mindmetrics's official remote [Model Context Protocol](https://modelcontextprotocol.io/) server.
+For Gemini CLI, use the [Mindmetrics extension](https://github.com/MindmetricsHQ/mindmetrics).
 
 Mindmetrics unifies marketing and advertising data from more than 30 connected platforms (Google Ads,
 Meta, DV360, TikTok, LinkedIn, Amazon DSP, GA4, Search Console, Merchant Center and more) into one query
-engine. With this plugin, Cursor can answer questions about spend and performance from your own live
+engine. With this plugin, your agent can answer questions about spend and performance from your own live
 data, build reports and saved queries, and manage alerts, without exports or copy-pasting.
 
 ## Install
+
+### Cursor
 
 1. Open **Customize** in Cursor's sidebar.
 2. Find **Mindmetrics** in the marketplace and select **Install**.
 3. Complete the Mindmetrics sign-in when Cursor asks, and choose the projects this connection may reach.
 
 Or run `/add-plugin mindmetrics` in chat.
+
+### Claude Code
+
+```
+/plugin install mindmetrics --marketplace MindmetricsHQ/mindmetrics-plugin
+```
+
+Or, from a terminal:
+
+```bash
+claude plugin marketplace add MindmetricsHQ/mindmetrics-plugin
+claude plugin install mindmetrics@mindmetrics
+```
+
+Then run `/mcp`, select `mindmetrics` and sign in.
+
+### Codex
+
+```bash
+codex plugin marketplace add MindmetricsHQ/mindmetrics-plugin
+codex plugin add mindmetrics@mindmetrics
+codex mcp login mindmetrics
+```
+
+### Gemini CLI
+
+```bash
+gemini extensions install https://github.com/MindmetricsHQ/mindmetrics
+```
+
+Then run `/mcp auth mindmetrics` inside Gemini CLI.
 
 ## MCP
 
@@ -29,7 +63,7 @@ Or run `/add-plugin mindmetrics` in chat.
 }
 ```
 
-Auth is OAuth 2.1 with dynamic client registration and PKCE. Cursor starts the sign-in the first time the
+Auth is OAuth 2.1 with dynamic client registration and PKCE. The client starts the sign-in the first time the
 server connects. Leave any OAuth client ID and secret blank: there is no API key to copy or store.
 
 ## Before you connect
@@ -51,7 +85,8 @@ The hosted server is the source of truth for tool names and schemas.
 
 ## Skills and commands
 
-The plugin ships four skills and two commands. None of them changes an ad account.
+The plugin ships four skills and two commands. None of them changes an ad account. Codex loads the
+skills only; the rule in `rules/` is read by Cursor only.
 
 | Name | What it does |
 | --- | --- |
@@ -68,7 +103,7 @@ The plugin ships four skills and two commands. None of them changes an ad accoun
 - Write access is off unless the user allows it when connecting.
 - Changes to live campaigns are laid out as a plan and checked before anything is sent, are applied only
   after the user confirms, and anything that cannot be undone is flagged first.
-- Cursor asks for approval before running MCP tools by default.
+- Cursor, Claude Code and Codex ask for approval before running MCP tools by default.
 
 ## Docs and support
 

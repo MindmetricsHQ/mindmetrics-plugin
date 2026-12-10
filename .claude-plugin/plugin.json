@@ -1,0 +1,33 @@
+{
+  "name": "mindmetrics",
+  "version": "1.1.0",
+  "description": "Query your marketing and advertising data from more than 30 connected platforms, see why spend or CPA moved, and review search terms. Read-only by default; nothing changes in an ad account without your yes.",
+  "author": {
+    "name": "Mindmetrics",
+    "email": "contact@mindmetrics.ai"
+  },
+  "homepage": "https://mindmetrics.ai",
+  "repository": "https://github.com/MindmetricsHQ/mindmetrics-plugin",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://mindmetrics.ai/privacy",
+  "termsOfServiceUrl": "https://mindmetrics.ai/terms",
+  "keywords": [
+    "mindmetrics",
+    "marketing",
+    "advertising",
+    "analytics",
+    "reporting",
+    "mcp",
+    "why it moved",
+    "change history",
+    "search terms",
+    "negative keywords",
+    "wasted ad spend",
+    "Google Ads",
+    "Meta Ads",
+    "GA4",
+    "CPA",
+    "ROAS"
+  ],
+  "mcpServers": "./mcp.json"
+}

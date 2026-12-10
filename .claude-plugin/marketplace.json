@@ -1,0 +1,24 @@
+{
+  "name": "mindmetrics",
+  "owner": {
+    "name": "Mindmetrics",
+    "email": "contact@mindmetrics.ai"
+  },
+  "metadata": {
+    "description": "Query your marketing and advertising data from more than 30 connected platforms, see why spend or CPA moved, and review search terms. Read-only by default; nothing changes in an ad account without your yes."
+  },
+  "plugins": [
+    {
+      "name": "mindmetrics",
+      "source": "./",
+      "description": "Query your marketing and advertising data from more than 30 connected platforms, see why spend or CPA moved, and review search terms. Read-only by default; nothing changes in an ad account without your yes.",
+      "version": "1.1.0",
+      "author": {
+        "name": "Mindmetrics",
+        "email": "contact@mindmetrics.ai"
+      },
+      "homepage": "https://mindmetrics.ai",
+      "category": "data_and_analytics"
+    }
+  ]
+}

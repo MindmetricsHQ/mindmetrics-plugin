@@ -1,0 +1,52 @@
+{
+  "name": "mindmetrics",
+  "version": "1.1.0",
+  "description": "Query your marketing and advertising data from more than 30 connected platforms, see why spend or CPA moved, and review search terms. Read-only by default; nothing changes in an ad account without your yes.",
+  "author": {
+    "name": "Mindmetrics",
+    "email": "contact@mindmetrics.ai"
+  },
+  "homepage": "https://mindmetrics.ai",
+  "repository": "https://github.com/MindmetricsHQ/mindmetrics-plugin",
+  "license": "MIT",
+  "keywords": [
+    "mindmetrics",
+    "marketing",
+    "advertising",
+    "analytics",
+    "reporting",
+    "mcp",
+    "why it moved",
+    "change history",
+    "search terms",
+    "negative keywords",
+    "wasted ad spend",
+    "Google Ads",
+    "Meta Ads",
+    "GA4",
+    "CPA",
+    "ROAS"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json",
+  "interface": {
+    "displayName": "Mindmetrics",
+    "shortDescription": "Your marketing and advertising data, read-only, from 30+ platforms",
+    "longDescription": "Query your marketing and advertising data from more than 30 connected platforms, see why spend or CPA moved, and review search terms. Read-only by default; nothing changes in an ad account without your yes. Four skills: check what the connection reaches, find why spend or CPA moved, sort wasted Google Ads search terms, and see where goals stand.",
+    "developerName": "Mindmetrics",
+    "category": "Productivity",
+    "capabilities": [
+      "Read"
+    ],
+    "websiteURL": "https://mindmetrics.ai",
+    "privacyPolicyURL": "https://mindmetrics.ai/privacy",
+    "termsOfServiceURL": "https://mindmetrics.ai/terms",
+    "defaultPrompt": [
+      "Which Mindmetrics projects and sources can this connection reach?",
+      "Why did spend or CPA move over the last 7 days?",
+      "Where does my project stand against its goals?"
+    ],
+    "logo": "./assets/logo.png",
+    "composerIcon": "./assets/logo.png"
+  }
+}
